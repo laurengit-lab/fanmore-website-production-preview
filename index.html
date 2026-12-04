@@ -14,16 +14,18 @@
 </script><title>FanMore | The loyalty economy for professional sports and entertainment</title><meta name="description" content="FanMore creates value for teams, leagues, venues, partners and fans everywhere they follow the game, inside the venue and far beyond it."><link rel="canonical" href="https://fanmore.ca/"><meta property="og:type" content="website"><meta property="og:site_name" content="FanMore"><meta property="og:title" content="FanMore | The loyalty economy for professional sports and entertainment"><meta property="og:description" content="FanMore creates value for teams, leagues, venues, partners and fans everywhere they follow the game, inside the venue and far beyond it."><meta property="og:url" content="https://fanmore.ca/"><meta property="og:image" content="https://fanmore.ca/og-image.jpg"><meta property="og:image:alt" content="FanMore: the loyalty economy for professional sports and entertainment."><meta property="og:locale" content="en_CA"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="FanMore | The loyalty economy for professional sports and entertainment"><meta name="twitter:description" content="FanMore creates value for teams, leagues, venues, partners and fans everywhere they follow the game, inside the venue and far beyond it."><meta name="twitter:image" content="https://fanmore.ca/og-image.jpg"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"FanMore","legalName":"FanMore Technologies Inc.","url":"https://fanmore.ca/","logo":"https://fanmore.ca/apple-touch-icon.png","email":"info@fanmore.ca","foundingDate":"2024","description":"FanMore creates value for teams, leagues, venues, partners and fans everywhere they follow the game, inside the venue and far beyond it.","address":{"@type":"PostalAddress","streetAddress":"997 Seymour Street, Unit 250","addressLocality":"Vancouver","addressRegion":"BC","postalCode":"V6B 3M1","addressCountry":"CA"}}</script><meta name="theme-color" content="#0A006B"><link rel="icon" href="./favicon.ico" sizes="any"><link rel="icon" href="./favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="./apple-touch-icon.png"><link rel="sitemap" href="./sitemap-index.xml"><!-- The fonts used above the fold, fetched alongside the CSS instead of after it. --><link rel="preload" href="./fonts/orbitron-800.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="./fonts/pangram-regular.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="./fonts/pangram-bold.woff2" as="font" type="font/woff2" crossorigin><script>(function(){const config = "{\"id\":\"G-PSGXKH19TQ\",\"hosts\":[\"fanmore.ca\",\"www.fanmore.ca\"]}";
 
   (function () {
-    var c = JSON.parse(config);
+    const c = JSON.parse(config);
     if (c.hosts.indexOf(location.hostname) === -1) return;
     window.dataLayer = window.dataLayer || [];
+    // gtag must queue the real `arguments` object, not an array.
     window.gtag = function () {
+      // eslint-disable-next-line prefer-rest-params
       window.dataLayer.push(arguments);
     };
     window.gtag('js', new Date());
     window.gtag('config', c.id);
     function load() {
-      var s = document.createElement('script');
+      const s = document.createElement('script');
       s.async = true;
       s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(c.id);
       document.head.appendChild(s);
